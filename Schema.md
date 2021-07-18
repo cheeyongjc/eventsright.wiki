@@ -29,6 +29,9 @@
 | updated_at  | datetime | not null |
 
 * index on `name, unique: true`
+* index on `hostId`
+* index on `venueId`
+* index on `categoryId`
 * `hostId` references `users`
 * `venueId` references `venues`
 * `categoryId` references `categories`
