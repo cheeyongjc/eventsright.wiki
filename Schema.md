@@ -28,10 +28,10 @@
 | created_at  | datetime | not null |
 | updated_at  | datetime | not null |
 
-*index on `name, unique: true`
-*`hostId` references `users`
-*`venueId` references `venues`
-*`categoryId` references `categories`
+* index on `name, unique: true`
+* `hostId` references `users`
+* `venueId` references `venues`
+* `categoryId` references `categories`
 
 # registrations
 | Column Name   | Data Type     | Details       |
@@ -42,9 +42,9 @@
 | created_at | datetime | not null |
 | updated_at  | datetime | not null |
 
-*index on `userId, unique: true`
-*`id` references `users`
-*`eventId` references `events`
+* index on `userId, unique: true`
+* `id` references `users`
+* `eventId` references `events`
 
 # venues
 | Column Name   | Data Type     | Details       |
@@ -58,7 +58,7 @@
 | created_at | datetime | not null |
 | updated_at  | datetime | not null |
 
-*`id` references `categories`
+* `id` references `categories`
 
 # categories
 | Column Name   | Data Type     | Details       |
