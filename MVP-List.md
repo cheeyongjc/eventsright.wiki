@@ -13,3 +13,8 @@
 ## Bookmarks
 * Guests will be redirected to login or signup. 
 * Logged in users can like an event to bookmark it for later.
+
+## Bonus
+* Google maps integration
+* Search
+* AWS upload
