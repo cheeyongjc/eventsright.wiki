@@ -5,7 +5,7 @@
 | firstName | string | not null |
 | lastName | string | not null |
 | email  | varchar  | not null, indexed, unique  |
-| username  | varchar | not null, unique |
+| username  | varchar | not null, indexed, unique |
 | hashedPassword  | varchar | not null |
 | created_at  | datetime | not null  |
 | updated_at  | datetime | not null  |
@@ -17,9 +17,9 @@
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| hostId | integer | not null, foreign key |
-| venueId  | integer | not null, foreign key|
-| categoryId  | integer | not null, foreign key|
+| hostId | integer | not null, indexed, foreign key |
+| venueId  | integer | not null, indexed, foreign key|
+| categoryId  | integer | not null, indexed, foreign key|
 | name  | varchar | not null, unique |
 | date  | date | not null |
 |start_time | time | not null |
@@ -41,7 +41,7 @@
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
 | eventId | integer | not null, foreign key |
-| userId | integer | not null, unique| 
+| userId | integer | not null, indexed, unique| 
 | created_at | datetime | not null |
 | updated_at  | datetime | not null |
 
@@ -53,7 +53,7 @@
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| name | string | not null| 
+| name | string | not null, indexed, unique| 
 | address | varchar | not null| 
 | city | string | not null| 
 | state | string | not null| 
@@ -62,11 +62,14 @@
 | updated_at  | datetime | not null |
 
 * `id` references `categories`
+* index on `name, unique: true`
 
 # categories
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| type | varchar | not null| 
+| category | varchar | not null, indexed, unique| 
 | created_at | datetime | not null |
 | updated_at  | datetime | not null |
+
+* index on `category, unique: true`
