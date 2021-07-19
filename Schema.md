@@ -61,7 +61,6 @@
 | created_at | datetime | not null |
 | updated_at  | datetime | not null |
 
-* `id` references `categories`
 * index on `name, unique: true`
 
 # categories
