@@ -40,7 +40,7 @@
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| eventId | integer | not null, foreign key |
+| eventId | integer | not null, indexed, foreign key |
 | userId | integer | not null, indexed| 
 | created_at | datetime | not null |
 | updated_at  | datetime | not null |
