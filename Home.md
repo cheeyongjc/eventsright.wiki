@@ -10,5 +10,6 @@ Eventsright, an [eventbrite] clone, is a self-service ticketing platform. Our go
 
 ## [Frontend Routes]
 
+[eventbrite]: https://www.eventbrite.com/
 [MVP List]: ./MVP-List
 [Schema]: ./Schema
