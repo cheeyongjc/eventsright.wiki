@@ -40,12 +40,11 @@
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| eventId | integer | not null, indexed, foreign key |
+| eventId | integer | not null, foreign key |
 | userId | integer | not null, indexed| 
 | created_at | datetime | not null |
 | updated_at  | datetime | not null |
 
-* index on `eventId`
 * index on `userId`
 * `id` references `users`
 * `eventId` references `events`
