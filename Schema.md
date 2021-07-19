@@ -46,8 +46,8 @@
 | updated_at  | datetime | not null |
 
 * index on `userId`
-* `id` references `users`
 * `eventId` references `events`
+* `userId` references `users`
 
 # venues
 | Column Name   | Data Type     | Details       |
