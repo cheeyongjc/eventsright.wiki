@@ -20,7 +20,7 @@
 | hostId | integer | not null, indexed, foreign key |
 | venueId  | integer | not null, indexed, foreign key|
 | categoryId  | integer | not null, indexed, foreign key|
-| name  | varchar | not null, unique |
+| name  | varchar | not null, indexed, unique |
 | date  | date | not null |
 |start_time | time | not null |
 |end_time | time | not null |
